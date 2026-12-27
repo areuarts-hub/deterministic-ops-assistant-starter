@@ -1,0 +1,33 @@
+business:
+  name: "Café Sierra Demo"
+  timezone: "America/Mexico_City"
+  currency: "MXN"
+  min_floor_staff: 2
+  closed_days: ["Monday"]
+
+catalog:
+  - sku: "ESP-01"
+    name: "Espresso Doble"
+    category: "Café"
+    price: 55.00
+    aliases: ["doble", "espresso", "cafe cargado"]
+  - sku: "LAT-01"
+    name: "Latte Vainilla 12oz"
+    category: "Café"
+    price: 72.00
+    aliases: ["latte", "vainilla", "leche"]
+  - sku: "PAN-01"
+    name: "Croissant de Mantequilla"
+    category: "Panadería"
+    price: 58.00
+    aliases: ["croissant", "cuernito", "pan"]
+  - sku: "COM-01"
+    name: "Combo Mañana (Latte + Croissant)"
+    category: "Combos"
+    price: 118.00
+    aliases: ["desayuno", "combo", "promocion"]
+
+policies:
+  min_notice_hours: 48
+  max_monthly_leave_days: 2
+  auto_approve_under_amount: 500.00
