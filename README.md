@@ -4,6 +4,8 @@ A **config-driven, zero-hallucination hybrid AI operations starter** built in Py
 
 > **Sanitized Open-Source Reference:** Uses fictional *Café Sierra Demo* data to demonstrate the exact production architectural pattern used in real hospitality/SMB operations — zero private business data or credentials.
 
+![Deterministic Ops Assistant Starter Demo](assets/demo-readme-loop.gif)
+
 ## Why Hybrid Deterministic + AI?
 
 Most AI agent demos fail in real operations because they rely on LLM memory for prices, shift schedules, and permissions. This architecture draws a hard boundary:
